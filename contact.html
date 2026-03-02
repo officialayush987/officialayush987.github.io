@@ -2,37 +2,76 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="description" content="Contact FreshMart for fresh snacks, orders, and inquiries.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Me - Ayush Kaithwas</title>
+    <title>Contact Us - FreshMart</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Navbar -->
-  <nav>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
+<header>
+    <div class="logo">FreshMart</div>
 
-  <!-- Contact Form -->
-  <div class="box">
-    <h1>Contact Me</h1>
-    <p>Feel free to send me a message!</p>
-    <form>
-      <input type="text" placeholder="Your Name" required><br>
-      <input type="email" placeholder="Your Email" required><br>
-      <textarea rows="5" placeholder="Your Message" required></textarea><br>
-      <button type="submit">Send Message</button>
-    </form>
-  </div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li>Cart (<span id="cart-count">0</span>)</li>
+        </ul>
+    </nav>
+</header>
 
-  <!-- Footer -->
-  <footer>
-    <p>© 2026 Ayush Kaithwas | All Rights Reserved</p>
-  </footer>
+<!-- Page Hero -->
+<section class="page-hero">
+    <h1>Contact FreshMart</h1>
+    <p>We would love to hear from you</p>
+</section>
+
+<!-- Contact Section -->
+<section class="contact-container">
+
+    <div class="contact-info">
+        <h2>Get in Touch</h2>
+        <p><strong>📍 Address:</strong> Main Market Road, Your City</p>
+        <p><strong>📞 Phone:</strong> +91 9876543210</p>
+        <p><strong>📧 Email:</strong> freshmart@email.com</p>
+        <p><strong>🕒 Timing:</strong> 9:00 AM - 9:00 PM</p>
+    </div>
+
+    <div class="contact-form">
+        <h2>Send a Message</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <input type="tel" id="phone" placeholder="Your Phone Number">
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 FreshMart Snacks | All Rights Reserved</p>
+</footer>
+
+<!-- Script -->
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Thank you! Your message has been sent successfully.");
+    this.reset();
+});
+</script>
 
 </body>
 </html>

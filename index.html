@@ -2,44 +2,56 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home - Ayush Kaithwas</title>
+    <title>FreshMart Snacks</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Navbar -->
-  <nav>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
+<header>
+    <div class="logo">FreshMart</div>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li>Cart (<span id="cart-count">0</span>)</li>
+        </ul>
+    </nav>
+</header>
 
-  <!-- Profile Image -->
-  <img src="ayush.jpg" alt="Ayush Kaithwas" class="myphoto">
+<section class="hero">
+    <h1>Fresh Biscuits & Namkeen</h1>
+    <p>Quality snacks at affordable prices</p>
+    <a href="products.html" class="btn">View Products</a>
+</section>
 
-  <!-- Hero Box -->
-  <div class="box">
-    <h1>Hi, I'm Ayush Kaithwas</h1>
-    <p>A passionate beginner web developer learning to build modern websites.</p>
-    <button onclick="location.href='contact.html'">Contact Me</button>
-  </div>
+<section class="features">
+    <div class="feature-box">
+        <h3>Fresh Products</h3>
+        <p>Daily fresh stock available</p>
+    </div>
 
-  <!-- About Section (Optional on Home) -->
-  <section class="about">
-    <h2>About Me</h2>
-    <p>
-      Hello! My name is Ayush Kaithwas. I am learning web development and this is my first multi-page website.
-      My goal is to become a professional web developer and create amazing websites and applications in the future.
-    </p>
-  </section>
+    <div class="feature-box">
+        <h3>Best Prices</h3>
+        <p>Affordable and reasonable rates</p>
+    </div>
 
-  <!-- Footer -->
-  <footer>
-    <p>© 2026 Ayush Kaithwas | All Rights Reserved</p>
-  </footer>
+    <div class="feature-box">
+        <h3>Fast Service</h3>
+        <p>Quick and friendly service</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 FreshMart Snacks | All Rights Reserved</p>
+</footer>
 
 </body>
 </html>

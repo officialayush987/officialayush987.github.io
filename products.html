@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - FreshMart</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">FreshMart</div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li>Cart (<span id="cart-count">0</span>)</li>
+        </ul>
+    </nav>
+</header>
+
+<section class="products">
+    <h2>Our Products</h2>
+
+    <div class="product-grid">
+
+        <div class="card">
+            <img src="images/goodday.jpg" alt="Good Day Biscuits">
+            <h3>Good Day Biscuits</h3>
+            <p class="price">₹30</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/namkeen.jpg" alt="Haldiram Namkeen">
+            <h3>Haldiram Namkeen</h3>
+            <p class="price">₹50</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/lays.jpg" alt="Lays Chips">
+            <h3>Lays Chips</h3>
+            <p class="price">₹20</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/parle.jpg" alt="Parle G Biscuits">
+            <h3>Parle-G Biscuits</h3>
+            <p class="price">₹10</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <a href="https://wa.me/919876543210" target="_blank" class="whatsapp-btn">
+        Order on WhatsApp
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 FreshMart Snacks | All Rights Reserved</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+let cartCount = 0;
+
+let buttons = document.querySelectorAll(".add-btn");
+let cartDisplay = document.getElementById("cart-count");
+
+buttons.forEach(function(button) {
+    button.addEventListener("click", function() {
+        cartCount++;
+        cartDisplay.textContent = cartCount;
+        alert("Product added to cart 🛒");
+    });
+});
+</script>
+
+</body>
+</html>
