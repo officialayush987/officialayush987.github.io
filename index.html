@@ -2,56 +2,114 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>FreshMart Snacks</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMart | Fresh Grocery Store</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="FreshMart - Buy fresh groceries, vegetables, snacks and daily essentials at best prices.">
+    <meta name="keywords" content="FreshMart, Grocery Store, Fresh Vegetables, Online Grocery">
+    <meta name="author" content="Ayush Kaithwas">
 
     <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <div class="logo">FreshMart</div>
-    
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="products.html">Products</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li>Cart (<span id="cart-count">0</span>)</li>
-        </ul>
-    </nav>
-</header>
+    <!-- ================= NAVBAR ================= -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Fresh<span>Mart</span></div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#products" class="btn">Shop Now</a>
+        </nav>
+    </header>
 
-<section class="hero">
-    <h1>Fresh Biscuits & Namkeen</h1>
-    <p>Quality snacks at affordable prices</p>
-    <a href="products.html" class="btn">View Products</a>
-</section>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Fresh & Organic Products Delivered to Your Door</h1>
+            <p>Best quality groceries at affordable prices.</p>
+            <a href="#products" class="btn-primary">Explore Products</a>
+        </div>
+    </section>
 
-<section class="features">
-    <div class="feature-box">
-        <h3>Fresh Products</h3>
-        <p>Daily fresh stock available</p>
-    </div>
+    <!-- ================= FEATURES ================= -->
+    <section class="features">
+        <div class="feature-box">
+            <h3>Fresh Products</h3>
+            <p>Daily fresh stock directly from farms.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Best Prices</h3>
+            <p>Affordable and competitive pricing.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Fast Delivery</h3>
+            <p>Quick and reliable doorstep delivery.</p>
+        </div>
+    </section>
 
-    <div class="feature-box">
-        <h3>Best Prices</h3>
-        <p>Affordable and reasonable rates</p>
-    </div>
+    <!-- ================= PRODUCTS ================= -->
+    <section class="products" id="products">
+        <h2>Our Popular Products</h2>
+        <div class="product-container">
 
-    <div class="feature-box">
-        <h3>Fast Service</h3>
-        <p>Quick and friendly service</p>
-    </div>
-</section>
+            <div class="product-card">
+                <img src="images/apple.jpg" alt="Fresh Apples">
+                <h4>Fresh Apples</h4>
+                <p>₹120 / kg</p>
+                <button>Add to Cart</button>
+            </div>
 
-<footer>
-    <p>© 2026 FreshMart Snacks | All Rights Reserved</p>
-</footer>
+            <div class="product-card">
+                <img src="images/milk.jpg" alt="Milk">
+                <h4>Organic Milk</h4>
+                <p>₹60 / litre</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/bread.jpg" alt="Bread">
+                <h4>Fresh Bread</h4>
+                <p>₹40</p>
+                <button>Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2>About FreshMart</h2>
+            <p>
+                FreshMart is your trusted grocery store providing fresh vegetables, fruits, snacks 
+                and daily essentials with premium quality and affordable prices.
+            </p>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT CTA ================= -->
+    <section class="contact-cta" id="contact">
+        <h2>Need Help? Contact Us Today!</h2>
+        <a href="contact.html" class="btn-primary">Contact Now</a>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <div class="footer-content">
+            <h3>FreshMart</h3>
+            <p>© 2026 FreshMart. All rights reserved.</p>
+        </div>
+    </footer>
 
 </body>
 </html>
